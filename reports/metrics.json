@@ -1,0 +1,19 @@
+{
+  "logistic_regression": {
+    "cv_roc_auc": 0.766,
+    "test_roc_auc": 0.776,
+    "test_pr_auc": 0.467
+  },
+  "xgboost": {
+    "cv_roc_auc": 0.863,
+    "test_roc_auc": 0.866,
+    "test_pr_auc": 0.718
+  },
+  "targeting": {
+    "best_target_top_pct": 15,
+    "churners_reached_pct": 54.3,
+    "campaign_profit_on_test_set": 36300,
+    "profit_if_everyone_targeted": -77900,
+    "lift_top_10pct": 4.15
+  }
+}
